@@ -1,0 +1,4 @@
+requests
+pymongo[srv]
+numpy
+scikit-learn
